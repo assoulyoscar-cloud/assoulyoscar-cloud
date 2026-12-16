@@ -1,75 +1,38 @@
-# Bonjour ! Oscar Assouly — Paysagiste · Technicien paysage et VRD · IA appliquée au paysage
+# Oscar Assouly — Paysage, VRD et IA appliquée
 
-Chargé de projets paysage et espaces verts (7 ans d'expérience),  
-je développe des outils IA concrets pour les professionnels du paysage.
+Chargé de projets paysage et espaces verts, je développe des outils IA concrets pour les professionnels du paysage, des espaces verts et de la VRD.
 
----
+Phases couvertes : AVP, PRO, VISA, DET, AOR.
 
-## Ce que je fais
+## Outils
 
-- 🌿 **Technicien Paysage / Espaces Verts** — AVP, PRO, DCE, EXE, AOR sur des projets urbains (ZAC, espaces publics, réaménagements)
-- 🤖 **IA appliquée au terrain** — automatisation des tâches répétitives : relances, comptes-rendus, rédaction de pièces marchés
-- 🛠️ **Développement d'outils SaaS** pour les agences paysage et les équipes MOE
+Présentation d'ensemble : **[Paysage IA](https://github.com/assoulyoscar-cloud/paysage-ia)**
 
----
-
-## Projets en cours
-
-| Projet | Description | Statut |
-|---|---|---|
-| Relance Mails | Outil de suivi et automatisation des relances par mail pour les chantiers | 🟡 MVP en cours |
-| MoeCopilot | Assistant IA pour les phases MOE — génération de documents DCE | 🔵 Concept / R&D |
-| StockPredi | Générateur de calepinage et estimatif pour revêtements paysagers | 🔵 Concept |
-| Paysage IA | Scripts, prompts et outils d'automatisation pour les paysagistes | 🟢 Actif |
-
----
+- **[Compte rendu de chantier](https://github.com/assoulyoscar-cloud/compte-rendu-chantier)** — compte rendu structuré à partir de notes en vrac. Spécification, modèle et exemple anonymisé.
+- **[Relances mail](https://github.com/assoulyoscar-cloud/relance-mails)** — relances de chantier encadrées, veille boîte mail, validation humaine avant envoi. Spécification et modèles.
+- **[Relecture technique](https://github.com/assoulyoscar-cloud/relecture-technique)** — contrôle CCTP et DPGF, normes à jour, postes manquants. Spécification et exemple.
+- **[MOE Copilot](https://github.com/assoulyoscar-cloud/moe-copilot-vitrine)** — génération de CCTP et estimatifs paysage / VRD. Vitrine publique, code en dépôt privé.
+- **StockPredi** — calepinage, terrasse bois et quantitatifs, PDF chantier. [stockpredi.fr](https://stockpredi.fr)
 
 ## Compétences
 
-**Métier paysage & VRD**  
+**Métier paysage & VRD**
 `Maîtrise d'œuvre` `Coordination de chantier` `Rédaction marchés (CCTP, BPU, DPGF)` `AutoCAD` `Vectorworks`
 
-**IA & Automatisation**  
-`Intégration d'outils IA dans les process métier` `Automatisation de tâches répétitives` `Prompt Engineering` `APIs IA`
+**IA & automatisation**
+`Automatisation de tâches répétitives` `Agents IA` `Prompt engineering` `Intégration d'outils IA dans les process métier`
 
-**En cours de développement**  
-`Architectures IA avancées` `Traitement documentaire intelligent` `Workflows automatisés`
+## Formations IA
 
----
-
-## Badges Claude Academy — Anthropic
-
-- ✅ Claude 101
-- ✅ Claude Platform 101
-- ✅ Claude Code 101
-- ✅ Claude Code in Action
-- ✅ Introduction to Claude Cowork
-- ✅ Introduction to Claude Tag
-- ✅ Introduction to Model Context Protocol (MCP)
-- ✅ Building Effective Human-Agent Teams
-- ✅ Introduction to Evals
-- ✅ AI Fluency for Educators
-
----
-
-## Certifications en cours (fin 2026)
-
-- 🎯 Google AI Essentials — Coursera
-- 🎯 IBM Generative AI Engineering — Coursera
-- 🎯 DeepLearning.AI — Generative AI with LLMs
-- 🎯 Microsoft PL-300 — Power BI Data Analyst
-
----
+- Claude Academy — Anthropic · 2025-2026 · prompt engineering, agents IA, automatisation
+- Objectif IA — OpenClassrooms · terminé
+- AI Foundations — OpenAI Academy · badge obtenu en décembre 2026
+- Career Essentials in Generative AI — Microsoft et LinkedIn · en cours
 
 ## Parcours
 
-7 ans en bureau d'études paysage et VRD (MOE, phases AVP→AOR), passé par :  
-Envert · Phytorestore · Métropole du Grand Nancy · Champ Libre (Paris)
-
-Projets de référence : ZAC, espaces publics, réaménagements urbains, coordination BET/architectes/entreprises
-
----
+Bureau d'études paysage et VRD (MOE, phases AVP à AOR) : Envert · Phytorestore · Métropole du Grand Nancy · Champ Libre (Paris)
 
 ## Contact
 
-*Paris 19e · Disponible pour échanges sur IA appliquée au paysage et BTP*
+Paris 19e · [LinkedIn](https://www.linkedin.com/in/oscar-assouly-502a6411b)
